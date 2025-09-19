@@ -1,6 +1,6 @@
 # Contenu des pages
 ## Contenu Page Accueil
-Section rédigée sur base de la [demande #18: Rédaction du contenu des pages](https://github.com/MajCha10/PRO_exemple_MajCha10/issues/18)   
+Section rédigée sur base de la [demande #18: Rédaction du contenu des pages](https://github.com/MajCha10/pro_majcha10/issues/18)   
 ## Contenu Page Restaurant
 Section rédigée sur base de la [demande #18: Rédaction du contenu des pages](https://github.com/MajCha10/pro_majcha10/issues/18)   
 ## Contenu Page Menu
